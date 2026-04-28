@@ -1,0 +1,4 @@
+news_id,title,source_name,source_type,url,published_at,fetched_at,summary,tags,country_or_region,macro_category,language,importance,raw_excerpt,status
+sample-news-001,示例资讯：季度增长观察,示例资讯源,rss,https://example.com/sample-growth,2026-04-01T09:00:00,2026-04-28T09:00:00,这是一条模拟资讯摘要用于测试资讯页面。,"示例;增长",中国,GDP与增长,zh,high,示例摘要片段,active
+sample-news-002,Sample News: Inflation Watch,Sample News Source,rss,https://example.com/sample-inflation,2026-04-05T08:30:00,2026-04-28T09:05:00,This is a sample summary for the news center demo.,"sample;inflation",United States,价格,en,medium,Sample excerpt,active
+sample-news-003,示例资讯：就业市场动态,示例资讯源,rss,https://example.com/sample-employment,2026-04-10T10:15:00,2026-04-28T09:10:00,这是一条关于就业的模拟资讯摘要。,"示例;就业",中国,就业,zh,medium,模拟片段,active

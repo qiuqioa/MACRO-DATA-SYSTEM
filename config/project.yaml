@@ -1,0 +1,6 @@
+project:
+  name: "macro-data-system"
+  title_cn: "宏观经济数据分析学习系统"
+  phase: "framework"
+  real_data_ingestion_enabled: false
+  description: "当前阶段只包含项目框架、配置模板和页面骨架。"

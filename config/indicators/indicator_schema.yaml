@@ -1,0 +1,37 @@
+indicator_schema:
+  required_fields:
+    - indicator_id
+    - chapter_id
+    - name_cn
+    - name_en
+    - category
+    - subcategory
+    - source_id
+    - source_name
+    - source_url
+    - data_table_name
+    - frequency
+    - unit
+    - geographic_scope
+    - dimensions
+    - start_period
+    - end_period
+    - update_frequency
+    - expected_release_time
+    - update_rule_id
+    - raw_data_format
+    - processed_data_format
+    - storage_raw
+    - storage_processed
+    - storage_warehouse
+    - fields
+    - transformations
+    - notes
+    - status
+  field_schema:
+    field_name: "string"
+    field_name_cn: "string"
+    dtype: "string"
+    unit: "string"
+    description: "string"
+    required: "boolean"

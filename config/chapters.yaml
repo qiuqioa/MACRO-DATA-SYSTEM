@@ -1,0 +1,9 @@
+chapters:
+  - chapter_id: "chapter_01"
+    title_cn: "待补充"
+    title_en: "To be added"
+    status: "placeholder"
+    note_path: "notes/chapters/chapter_01_placeholder.md"
+    indicator_config: "config/indicators/chapter_01_placeholder.yaml"
+    data_format_config: "config/data_formats/chapter_01_placeholder.yaml"
+    description: "后续根据书本第一章内容补充。"

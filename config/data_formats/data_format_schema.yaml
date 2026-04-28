@@ -1,0 +1,16 @@
+data_format_schema:
+  required_fields:
+    - format_id
+    - chapter_id
+    - source_id
+    - indicator_ids
+    - file_type
+    - encoding
+    - sheet_name
+    - header_rows
+    - time_column
+    - value_columns
+    - dimension_columns
+    - unit_columns
+    - missing_value_rules
+    - notes

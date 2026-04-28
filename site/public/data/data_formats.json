@@ -1,0 +1,18 @@
+[
+  {
+    "format_id": "example_placeholder_format",
+    "chapter_id": "chapter_01",
+    "source_id": "placeholder_source",
+    "indicator_ids": "['example_placeholder']",
+    "file_type": "待补充",
+    "encoding": "待补充",
+    "sheet_name": "待补充",
+    "header_rows": "[]",
+    "time_column": "待补充",
+    "value_columns": "[]",
+    "dimension_columns": "[]",
+    "unit_columns": "[]",
+    "missing_value_rules": "待补充",
+    "notes": "占位数据格式，不代表任何真实文件结构。"
+  }
+]

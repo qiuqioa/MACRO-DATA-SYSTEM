@@ -1,0 +1,7 @@
+{
+  "project_name": "宏观经济数据分析学习系统",
+  "generated_at": "2026-04-28T12:11:53.319789+00:00",
+  "description": "当前阶段只包含项目框架、配置模板和页面骨架。",
+  "version": "0.1.0",
+  "data_notice": "这是 GitHub Pages 静态展示版，仅包含轻量配置、摘要与目录信息。本地交互分析请使用 Streamlit。"
+}

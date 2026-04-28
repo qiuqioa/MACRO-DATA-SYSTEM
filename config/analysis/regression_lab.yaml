@@ -1,0 +1,31 @@
+default_data_priority:
+  - duckdb
+  - processed
+  - sample
+  - generated
+
+allowed_transformations:
+  - level
+  - log
+  - diff
+  - log_diff
+  - pct_change
+  - yoy
+  - qoq
+  - zscore
+
+allowed_standard_errors:
+  - ordinary
+  - HC1
+  - HC3
+  - HAC
+
+default_hac_lags: 2
+
+warning_texts:
+  - 本页面用于宏观数据探索性回归。
+  - 宏观时间序列常存在趋势、季节性、自相关和伪回归问题。
+  - 正式研究中建议进一步进行平稳性、协整、滞后结构和稳健性检验。
+  - 当前示例数据为模拟数据，仅用于测试回归实验室功能。
+
+output_dir: outputs/regression

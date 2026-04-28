@@ -1,0 +1,13 @@
+sources:
+  - source_id: "placeholder_source"
+    source_name: "待补充资讯源"
+    source_type: "rss_or_web"
+    institution: "待补充"
+    url: ""
+    rss_url: ""
+    language: "zh"
+    country_or_region: "待补充"
+    macro_categories: []
+    fetch_method: "placeholder"
+    enabled: false
+    notes: "后续由用户补充。"

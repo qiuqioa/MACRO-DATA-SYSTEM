@@ -1,0 +1,288 @@
+:root {
+  color-scheme: light;
+  font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #1f2937;
+  background: #f5f7fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #f5f7fb;
+  color: #1f2937;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.5rem;
+  background: rgba(255, 255, 255, 0.95);
+  border-bottom: 1px solid #dde4f0;
+  backdrop-filter: blur(8px);
+}
+
+.navbar-brand {
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.navbar-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.nav-link {
+  padding: 0.5rem 0.8rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: transparent;
+  cursor: pointer;
+  color: #4b5563;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  background: #e8eefb;
+  border-color: #c8d4ef;
+  color: #143c7d;
+}
+
+.main-content {
+  width: min(1200px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 2rem 0 3rem;
+  flex: 1;
+}
+
+.loading-panel,
+.empty-state {
+  padding: 2rem;
+  border-radius: 16px;
+  background: #ffffff;
+  border: 1px solid #dde4f0;
+}
+
+.page-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.page-header h1,
+.hero-card h1 {
+  margin: 0 0 0.5rem;
+  font-size: 2rem;
+}
+
+.page-header p,
+.hero-card p,
+.content-card p,
+.chart-placeholder p,
+.empty-state p {
+  margin: 0;
+  color: #4b5563;
+}
+
+.hero-card,
+.content-card,
+.chart-placeholder,
+.feature-card {
+  border-radius: 18px;
+  border: 1px solid #dde4f0;
+  background: #ffffff;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.04);
+}
+
+.hero-card {
+  padding: 2rem;
+}
+
+.eyebrow {
+  font-size: 0.85rem;
+  color: #325da8;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.hero-meta,
+.content-card-meta,
+.tag-row,
+.filter-row,
+.filter-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.hero-meta,
+.content-card-meta {
+  margin-top: 1rem;
+  color: #64748b;
+  font-size: 0.92rem;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.feature-card {
+  padding: 1.25rem;
+}
+
+.feature-card h3,
+.content-card h3,
+.chart-placeholder h3 {
+  margin: 0 0 0.5rem;
+}
+
+.card-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.content-card,
+.chart-placeholder {
+  padding: 1.25rem;
+}
+
+.filter-row,
+.filter-grid {
+  align-items: center;
+}
+
+.filter-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+.search-box,
+.filter-select {
+  width: 100%;
+  min-height: 42px;
+  padding: 0.7rem 0.9rem;
+  border-radius: 12px;
+  border: 1px solid #cfd8e8;
+  background: #ffffff;
+}
+
+.search-box:focus,
+.filter-select:focus {
+  outline: 2px solid #b8cdf2;
+  border-color: #8fb0e8;
+}
+
+.tag-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  background: #edf2ff;
+  color: #35579f;
+  font-size: 0.82rem;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  border-radius: 16px;
+  border: 1px solid #dde4f0;
+  background: #ffffff;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 860px;
+}
+
+.data-table th,
+.data-table td {
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid #ecf0f6;
+  text-align: left;
+  vertical-align: top;
+}
+
+.data-table th {
+  background: #f9fbff;
+  color: #334155;
+  font-size: 0.9rem;
+}
+
+.chart-placeholder-box {
+  margin-top: 1rem;
+  padding: 1.5rem;
+  border: 1px dashed #b7c7e6;
+  border-radius: 14px;
+  color: #64748b;
+  background: #f8fbff;
+}
+
+.muted-text {
+  color: #6b7280;
+}
+
+.text-link {
+  color: #0f4aa3;
+  font-weight: 600;
+}
+
+.site-footer {
+  padding: 1.2rem 1.5rem 2rem;
+  text-align: center;
+  color: #6b7280;
+  font-size: 0.92rem;
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    width: min(100% - 1rem, 1200px);
+    padding: 1rem 0 2rem;
+  }
+
+  .navbar {
+    padding: 0.9rem 1rem;
+  }
+
+  .hero-card,
+  .content-card,
+  .feature-card,
+  .chart-placeholder {
+    padding: 1rem;
+  }
+
+  .page-header h1,
+  .hero-card h1 {
+    font-size: 1.6rem;
+  }
+}

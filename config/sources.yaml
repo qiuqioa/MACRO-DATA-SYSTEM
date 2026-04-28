@@ -1,0 +1,16 @@
+sources:
+  - source_id: "placeholder_source"
+    source_name_cn: "待补充数据源"
+    source_name_en: "Placeholder source"
+    institution: "待补充"
+    website: ""
+    data_portal_url: ""
+    api_available: null
+    download_available: null
+    manual_download_required: null
+    data_formats: []
+    update_frequency: "待补充"
+    access_notes: "后续根据章节内容补充。"
+    crawler_status: "not_implemented"
+    legal_notes: "待补充。"
+    remarks: "当前为占位数据源，不代表任何真实机构或接口。"

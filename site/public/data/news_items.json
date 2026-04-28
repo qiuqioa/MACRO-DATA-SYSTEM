@@ -1,0 +1,47 @@
+[
+  {
+    "title": "示例资讯：季度增长观察",
+    "source_name": "示例资讯源",
+    "url": "https://example.com/sample-growth",
+    "published_at": "2026-04-01T09:00:00",
+    "summary": "这是一条模拟资讯摘要用于测试资讯页面。",
+    "tags": [
+      "示例",
+      "增长"
+    ],
+    "macro_category": "GDP与增长",
+    "country_or_region": "中国",
+    "language": "zh",
+    "importance": "high"
+  },
+  {
+    "title": "Sample News: Inflation Watch",
+    "source_name": "Sample News Source",
+    "url": "https://example.com/sample-inflation",
+    "published_at": "2026-04-05T08:30:00",
+    "summary": "This is a sample summary for the news center demo.",
+    "tags": [
+      "sample",
+      "inflation"
+    ],
+    "macro_category": "价格",
+    "country_or_region": "United States",
+    "language": "en",
+    "importance": "medium"
+  },
+  {
+    "title": "示例资讯：就业市场动态",
+    "source_name": "示例资讯源",
+    "url": "https://example.com/sample-employment",
+    "published_at": "2026-04-10T10:15:00",
+    "summary": "这是一条关于就业的模拟资讯摘要。",
+    "tags": [
+      "示例",
+      "就业"
+    ],
+    "macro_category": "就业",
+    "country_or_region": "中国",
+    "language": "zh",
+    "importance": "medium"
+  }
+]

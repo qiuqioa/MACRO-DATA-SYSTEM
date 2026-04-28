@@ -1,0 +1,11 @@
+release_rules:
+  - update_rule_id: "placeholder_update_rule"
+    name: "待补充更新规则"
+    frequency: "待补充"
+    expected_months: []
+    expected_days: []
+    expected_time_lag: "待补充"
+    source_id: "placeholder_source"
+    check_method: "待补充"
+    notes: "后续根据数据源实际发布规则补充。"
+    status: "placeholder"

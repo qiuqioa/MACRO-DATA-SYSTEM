@@ -1,0 +1,32 @@
+[
+  {
+    "indicator_id": "example_placeholder",
+    "chapter_id": "chapter_01",
+    "name_cn": "待补充",
+    "name_en": "To be added",
+    "category": "待补充",
+    "subcategory": "待补充",
+    "source_id": "placeholder_source",
+    "source_name": "待补充",
+    "source_url": "",
+    "data_table_name": "待补充",
+    "frequency": "待补充",
+    "unit": "待补充",
+    "geographic_scope": "待补充",
+    "dimensions": "[]",
+    "start_period": "待补充",
+    "end_period": "待补充",
+    "update_frequency": "待补充",
+    "expected_release_time": "待补充",
+    "update_rule_id": "placeholder_update_rule",
+    "raw_data_format": "待补充",
+    "processed_data_format": "待补充",
+    "storage_raw": "data/raw/",
+    "storage_processed": "data/processed/",
+    "storage_warehouse": "data/warehouse/",
+    "fields": "[{'field_name': 'placeholder_field', 'field_name_cn': '待补充字段', 'dtype': 'string', 'unit': '', 'description': '后续补充字段含义。', 'required': False}]",
+    "transformations": "[]",
+    "notes": "占位指标，不代表任何真实宏观指标。",
+    "status": "placeholder"
+  }
+]

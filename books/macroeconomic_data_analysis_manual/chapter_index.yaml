@@ -1,0 +1,10 @@
+book:
+  book_id: "macroeconomic_data_analysis_manual"
+  title_cn: "宏观经济数据分析手册"
+  status: "placeholder"
+chapters:
+  - chapter_id: "chapter_01"
+    title_cn: "待补充"
+    title_en: "To be added"
+    status: "placeholder"
+    notes: "后续根据书本章节目录补充。"
